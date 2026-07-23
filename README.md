@@ -1,6 +1,6 @@
-# Stata Replication Package Template
+# Replication Package Template: Making econometric analysis reproducible 
 
-A template for a fully reproducible, exhibit-driven Stata replication package,
+A template for a fully reproducible, output-driven replication package,
 modeled on the structure I helped build and document for **Glass Walls**
 (*Journal of Political Economy*, 2026), a an academic study that provides the first 
 causal estimates of the distance penalty for women traveling outside of their villages
