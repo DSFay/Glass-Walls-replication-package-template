@@ -2,13 +2,16 @@
 
 A template for a fully reproducible, exhibit-driven Stata replication package,
 modeled on the structure I helped build and document for **Glass Walls**
-(*Journal of Political Economy*, 2026), a 13+ year, $3M+ randomized evaluation of
-skilling take-up among women across 234 villages and 6,389 households in Punjab,
-Pakistan.
+(*Journal of Political Economy*, 2026), a an academic study that provides the first 
+causal estimates of the distance penalty for women traveling outside of their villages
+to attend skills trainings (reffered to as the "Glass Wall"). This study is just one
+product of a 13+ year, $3M+ randomized evaluation of skilling take-up among women
+across 234 villages and 6,389 households in Punjab, Pakistan.
 
 This repository is my own template. It reproduces the *architecture and
 conventions* of that package, not its code or data. The archived Glass Walls
-package (the real do-files and analysis data) lives at its published home:
+package (the real do-files and analysis data) lives on the Harvard Dataverse, 
+alongside other replication packages for JPE:
 
 > https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UICHET
 
@@ -19,10 +22,8 @@ a single master script.
 
 ## My role on the underlying package
 
-Across two rounds of revise-and-resubmit at the JPE, I provided research support. I built the gender analysis using World Bank and World
-Values Survey mobility indicators, validated the spatial safety measures
-(straight-line and travel distance, settlement boundaries, and underpopulated travel paths), supported the multiple-hypothesis-testing strategy, and consolidated 34,000 lines of legacy code and 1 GB of
-experimental data, contributed by many research assistants over 13+ years, into a documented package that regenerates the project from start to finish, including all tables and figures in the paper.
+Across two rounds of revisions at JPE, I provided research support. I built the gender analysis using World Bank and World
+Values Survey mobility indicators, validated the spatial safety measures (straight-line and travel distance, settlement boundaries, and underpopulated travel paths), supported the multiple-hypothesis-testing strategy, and consolidated 34,000 lines of legacy code and 1 GB of experimental data, contributed by many research assistants over 13+ years, into a documented package that regenerates the project from start to finish, including all tables and figures in the paper.
 
 ## How the package is organized
 
