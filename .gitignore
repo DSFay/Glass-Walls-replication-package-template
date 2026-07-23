@@ -1,0 +1,16 @@
+# Data regenerates from source and is not redistributed here
+data/analysis_data/*
+data/impact_data/*
+!data/analysis_data/.gitkeep
+!data/impact_data/.gitkeep
+
+# Compiled exhibits
+tables_figures/gph/*
+tables_figures/tex/input/*
+tables_figures/tex/notes/*
+!tables_figures/**/.gitkeep
+
+# Stata / editor cruft
+*.log
+*.smcl
+.DS_Store
